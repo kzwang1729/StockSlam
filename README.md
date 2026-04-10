@@ -1,6 +1,6 @@
 # StockSlam
 
-Simulation-first scaffold for a multiplayer mock trading game.
+Simulation-first scaffold for a multiplayer mock trading game described by Kris Abdelmessih (https://moontowermeta.com/mock-trading/)
 
 ## Setup
 
